@@ -1,0 +1,12 @@
+{
+  "versionCode": 19,
+  "versionName": "1.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/vishalrathore43/muse-multi-releases/main/muse-multi.apk",
+  "notes": [
+    "Downloads save per account folder: Download/Muse Multi/<Account Name>/",
+    "In-app update: future versions install from inside the app",
+    "Local file vault kept"
+  ],
+  "size": 41668979,
+  "sha256": "5afa601efa68595a1278059a05b16c0525b2334b8400a614e19491513b629f58"
+}
